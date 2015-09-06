@@ -1,4 +1,5 @@
 ====== Linux Kernel Study 12차 Team D ======
+
 이 스터디는2015년 4월 23일 ARM용 Linux kernel을 분석하기 위해 시작하였습니다.
 
   * [[http://www.yes24.com/24/goods/12982537 | UNIX V6로 배우는 커널의 원리와 구조]] - 2015.04.30 ~ 2015.07.11
