@@ -3,3 +3,4 @@
  * [ 라즈베리파이 ATAGS 정보 ](https://www.raspberrypi.org/forums/viewtopic.php?t=10889&p=123721)
  * [ 라즈베리파이2 kernel 4.1.7 부팅 로그 ](raspberrypi2_bootinglog)
  * [ 라즈베리파이2 kernel 4.1.7 config 파일 ](raspberrypi2_config)
+ * [ 라즈베리파이2 kernel 4.1.7 fdt(DTB) 파일 ](raspberrypi2_fdt)
