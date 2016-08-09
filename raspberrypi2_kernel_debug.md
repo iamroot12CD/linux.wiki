@@ -72,7 +72,23 @@ $ make bcm2709_defconfig
 $ make menuconfig
 
 Kernel hacking --> Compile-time checks and compiler option --> Compile the kernel with debug info --> Enable
+```
+* 최적화 옵션 변경
+```sh
+$ vim Makefile
+```
+```make
+ifdef CONFIG_CC_OPTIMIZE_FOR_SIZE
+KBUILD_CFLAGS	+= -Os $(call cc-disable-warning,maybe-uninitialized,)
+else
+KBUILD_CFLAGS	+= -O2 # --> 이것을 -O1 으로 변경.. 
+endif
+```
 
+  * 최적화 옵션을 설정 하지 않을려면 -O0으로 해야 하나 -O0으로 컴파일 하면 에러가 발생한다..(혹시 수정 방법을 아시는 분은 메일로 좀 알려주시길..)
+
+* 커널 빌드
+```sh
 $ make -j$(nproc) zImage modules dtbs
 ```
 
