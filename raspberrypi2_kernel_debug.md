@@ -107,6 +107,14 @@ $ vi ~/git/pi2/run_qemu.sh
 
 ```sh
 #!/bin/sh
+AA=$(echo $PATH|grep linux-gnueabihf |wc -l)
+if [ ${AA} -eq 0 ] ; then
+	export PATH=~/git/pi2/tools/arm-bcm2708/arm-rpi-4.9.3-linux-gnueabihf/bin:$PATH
+	export KERNEL=kernel7
+
+	export ARCH=arm
+	export CROSS_COMPILE=arm-linux-gnueabihf-
+fi
 
 BOOT_CMDLINE="rw earlyprintk loglevel=8 console=ttyAMA0,115200 console=tty1 dwc_otg.lpm_enable=0 root=/dev/mmcblk0p2"
 DTB_FILE="bcm2709-rpi-2-b.dtb"
@@ -117,46 +125,52 @@ echo "target remote localhost:1234"
 qemu-system-arm -s -S -M raspi2 -kernel ${KERNEL_IMG} \
     -sd ${SD_IMG} \
     -append "${BOOT_CMDLINE}" \
-    -dtb ${DTB_FILE} -serial stdio
+    -dtb ${DTB_FILE} -serial stdio &
+
+QEMU_PID=$!
+sleep 1
+arm-linux-gnueabihf-gdb -ex "target remote localhost:1234" ~/git/pi2/linux/vmlinux
+
+kill -9 ${QEMU_PID}
 ```
 
-* QEMU 실행
+* QEMU 실행 및 디버깅
 
 ```sh
-$ sh ./run_qemu.sh
-```
+$ chmod a+x run_qemu.sh
 
-* gdb 실행
- 새터미널을 띄운후 gdb 실행(디버깅)
+$ ./run_qemu.sh 
+target remote localhost:1234
+VNC server running on '::1;5900'
+Reading symbols from ./vmlinux...done.
+Remote debugging using localhost:1234
+__vectors_start () at arch/arm/kernel/entry-armv.S:1219
+1219		W(b)	vector_rst
 
-```sh
-$ cd ~/git/pi2
-$ source env.sh
-$ cd ~/git/pi2/linux
-$ arm-linux-gnueabihf-gdb ./vmlinux
-```
-
-```gdb
-# GDB shell에서 target remote localhost:1234 명령을 친다.
-(gdb) target remote localhost:1234
-
-# start_kernel 에 브레이크 포인트 셋팅
+# start_kernel에 브레이크 포인트 설정
 (gdb) b start_kernel
+Breakpoint 1 at 0x8079d9c0: file init/main.c, line 546.
 
-# 디버깅 시작.
+# 디버깅 시작 continue
 (gdb) c
+Continuing.
+Uncompressing Linux... done, booting the kernel.
 
-# 소스 확인
+Breakpoint 1, start_kernel () at init/main.c:546
+546	{
+
+# 소스보기.
 (gdb) list
-493 vmalloc_init();
-494 ioremap_huge_init();
-495 }
-496
-497 asmlinkage __visible void __init start_kernel(void)
-498 {
-499 char *command_line;
-500 char *after_dashes;
-501
-502 /*
-(gdb)
+541		vmalloc_init();
+542		ioremap_huge_init();
+543	}
+544	
+545	asmlinkage __visible void __init start_kernel(void)
+546	{
+547		char *command_line;
+548		char *after_dashes;
+549	
+550		/*
+(gdb) 
+
 ```
