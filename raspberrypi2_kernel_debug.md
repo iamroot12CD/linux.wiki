@@ -107,8 +107,7 @@ $ vi ~/git/pi2/run_qemu.sh
 
 ```sh
 #!/bin/sh
-AA=$(echo $PATH|grep linux-gnueabihf |wc -l)
-if [ ${AA} -eq 0 ] ; then
+if [ "$KERNEL" != "7" ] ; then
 	export PATH=~/git/pi2/tools/arm-bcm2708/arm-rpi-4.9.3-linux-gnueabihf/bin:$PATH
 	export KERNEL=kernel7
 
