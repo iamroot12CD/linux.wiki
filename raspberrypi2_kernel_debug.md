@@ -102,7 +102,7 @@ $ cp arch/arm/boot/dts/bcm2709-rpi-2-b.dtb ~/git/pi2
 * QEMNU 실행 스크립트 작성.
 
 ```sh
-$ vi ~/git/pi2/run_qemu.sh
+$ vi ~/git/pi2/kernel_debug.sh
 ```
 
 ```sh
@@ -136,9 +136,9 @@ kill -9 ${QEMU_PID}
 * QEMU 실행 및 디버깅
 
 ```sh
-$ chmod a+x run_qemu.sh
+$ chmod a+x kernel_debug.sh
 
-$ ./run_qemu.sh 
+$ ./kernel_debug.sh 
 target remote localhost:1234
 VNC server running on '::1;5900'
 Reading symbols from ./vmlinux...done.
