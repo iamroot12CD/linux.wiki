@@ -13,8 +13,8 @@
  * [ Cortex-A Series Programmer's Guide Version 4.0 ](http://kernelstudy.kr/wiki/lib/exe/fetch.php?media=kernel_original_12_a:den0013d_cortex_a_series_pg.pdf)
 
 # 기타
+ * [ 12차 CD팀 git 사용법 ](https://github.com/iamroot12CD/linux/wiki/iamroot12CD_git)            
  * [ ARM 시뮬레이터 사용법 ](http://kernelstudy.kr/wiki/doku.php?id=%EC%8A%A4%ED%84%B0%EB%94%94:kernel_%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90_%EC%8A%A4%ED%84%B0%EB%94%94_12%EC%B0%A8_d:arm_sim)          
- * [ 12차 CD팀 git 사용법 ](http://kernelstudy.kr/wiki/doku.php?id=%EC%8A%A4%ED%84%B0%EB%94%94:kernel_%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90_%EC%8A%A4%ED%84%B0%EB%94%94_12%EC%B0%A8_d:git)            
  * [ kernel_오리지널_스터디_12차_A ](http://kernelstudy.kr/wiki/doku.php?id=%EC%8A%A4%ED%84%B0%EB%94%94:kernel_%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90_%EC%8A%A4%ED%84%B0%EB%94%94_12%EC%B0%A8_a)         
  * [ 우분투 14.04환경에서 qemu에 ARM리눅스 에뮬레이터 환경 만들기 - 노루 ](http://norus.tistory.com/38)
  * [ GDB 명령어 정리 ](http://blog.naver.com/euclid1001/40179341273)             
