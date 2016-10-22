@@ -24,6 +24,7 @@ $ git submodule update --init dtc
 
 * compile 및 설치
 ```sh
+$ sudo apt-get install build-essential libglib2.0-dev zlib1g-dev libpixman-1-dev
 $ cd ~/git/pi2/qemu
 
 $ ./configure --target-list=arm-softmmu
