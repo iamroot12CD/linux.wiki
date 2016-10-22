@@ -68,6 +68,7 @@ $ source env.sh
 $ cd ~/git/pi2/
 $ git clone --depth=1 https://github.com/raspberrypi/linux
 
+$ sudo apt-get install libncurses5-dev
 $ cd linux
 $ make bcm2709_defconfig
 $ make menuconfig
