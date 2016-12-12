@@ -176,5 +176,8 @@ Breakpoint 1, start_kernel () at init/main.c:546
 
 ```
 
+## GDB 사용 방법
+ - [gdb 명령어 정리](http://blog.naver.com/euclid1001/40179341273)
+
 ## Writer
  * [fehead](http://github.com/fehead)
