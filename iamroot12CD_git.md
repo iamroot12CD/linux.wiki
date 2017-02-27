@@ -59,7 +59,7 @@
 ###  vim 사용법
 ##  기본 설치
 ```shell
-   sudo apt-get install vim vim-gtk
+   sudo apt-get install vim vim-gtk exuberant-ctags cscope
 ```
 
 ##  주석 플러그인과 vimrc 설정하기
