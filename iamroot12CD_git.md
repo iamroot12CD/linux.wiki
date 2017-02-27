@@ -80,12 +80,15 @@ cs add $HOME/src/kernel/linux/cscope.out " 자신의 리눅스 소스에 맞게 
 ```
 
  * 단축키 목록
+   * 함수나 변수 위에서 ctrl + ] : 함수, 변수 정의, 선언부로 이동
+   * 함수나 변수 위에서 ctrl + t : 호출 복귀(ctrl + ] 반대 기능)
    * 함수나 변수 위에서  ,css   : Find this C Symbol
    * 함수나 변수 위에서  ,csc   : Find functions calling this function
    * 함수나 변수 위에서  ,csd   : Find functions called by this function
    * 함수나 변수 위에서  ,csg   : "Find this definition
    * F5 : 주석
    * F3 : 블럭지정(v, V) 후 클립보드 복사, F4 : 클립보드 붙여넣기 (vim-gtk 설치 필요)
+
 
 ##  관련 URL
   * [ctags, cscope 설치 및 설정](http://csl.skku.edu/uploads/SSE3044F12/vim_ctags_cscope.pdf)
