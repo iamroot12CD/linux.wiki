@@ -12,6 +12,7 @@
  * [ ARM Architecture Reference Manual ](https://www.scss.tcd.ie/~waldroj/3d1/arm_arm.pdf)
  * [ Cortex™-A7 MPCore™ Technical Reference Manual Revision: r0p5 ](http://infocenter.arm.com/help/topic/com.arm.doc.ddi0464f/DDI0464F_cortex_a7_mpcore_r0p5_trm.pdf)
  * [ Cortex-A Series Programmer's Guide Version 4.0 ](http://kernelstudy.kr/wiki/lib/exe/fetch.php?media=kernel_original_12_a:den0013d_cortex_a_series_pg.pdf)
+ * [Raspberry Pi B+ Pinout Leaf, GPIO PinLayout pdf](https://github.com/splitbrain/rpibplusleaf)
 
 # 기타
  * [ 12차 CD팀 git 사용법 ](https://github.com/iamroot12CD/linux/wiki/iamroot12CD_git)            
