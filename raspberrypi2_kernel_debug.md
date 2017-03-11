@@ -36,7 +36,8 @@ $ sudo make install
 * 참고 URL [Raspberry Pi Kernel Building](https://www.raspberrypi.org/documentation/linux/kernel/building.md)
 * 라즈베리파이2 이미지 다운로드 [Raspberry PI 2 Image download](https://downloads.raspberrypi.org/raspbian_latest)
 * 압축을 푼뒤 raspbian-jessie.img 파일명으로 변경한다
-
+* 32 bit의 경우 arm-linux-gnueabihf-를 arm-linux-gnueabi- 로 바꾼다.
+ 
 * 라즈베리파이2 컴파일러 및 툴체인 설치
 ```sh
 $ mkdir ~/git/pi2
