@@ -69,6 +69,8 @@ $ source env.sh
 $ cd ~/git/pi2/
 $ git clone --depth=1 https://github.com/raspberrypi/linux
 
+$ git checkout tag5  #  2016년 11월 이후 버전에서만 실행
+
 $ sudo apt-get install libncurses5-dev
 $ cd linux
 $ make bcm2709_defconfig
@@ -182,3 +184,4 @@ Breakpoint 1, start_kernel () at init/main.c:546
 
 ## Writer
  * [fehead](http://github.com/fehead)
+ * [송원식 - 2016년 11월 이후 버전 커널 컴파일 수정](http://www.iamroot.org/xe/index.php?document_srl=179241&mid=Knowledge#comment)
