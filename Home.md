@@ -4,7 +4,7 @@
  * [ 라즈베리파이 ATAGS 정보 ](https://www.raspberrypi.org/forums/viewtopic.php?t=10889&p=123721)
  * [ 라즈베리파이2 kernel 4.1.6 부팅 로그 ](raspberrypi2_bootinglog)
  * [ 라즈베리파이2 kernel 4.1.6 config 파일 ](raspberrypi2_config)
- * [ 라즈베리파이2 kernel 4.1.6 fdt(DTB) 파일 ](raspberrypi2_fdt)
+ * [ 라즈베리파이2 kernel 4.1.6 fdt(DTB) 파일 ](raspberrypi2_fdt_4.1)
  * [ 라즈베리파이2 kernel 4.1.6 elf header 정보 ](raspberrypi2_elf_header)
  * [ QEMU를 이용한 라즈베리파이2 커널 디버깅 ](raspberrypi2_kernel_debug)
  * [ 라즈베리 파이 커널 크로스 컴파일 방법 ](https://www.raspberrypi.org/documentation/linux/kernel/building.md)
