@@ -67,7 +67,7 @@ $ source env.sh
 * 커널 컴파일시 추가 셋팅
 ```sh
 $ cd ~/git/pi2/
-$ git clone --depth=1 https://github.com/raspberrypi/linux
+$ git clone https://github.com/raspberrypi/linux
 
 $ git checkout tag5  #  2016년 11월 이후 버전에서만 실행
 
