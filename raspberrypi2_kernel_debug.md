@@ -37,7 +37,7 @@ $ sudo make install
 * 라즈베리파이2 이미지 다운로드 [Raspberry PI 2 Image download](https://downloads.raspberrypi.org/raspbian_latest)
 * 압축을 푼뒤 raspbian-jessie.img 파일명으로 변경한다
 * 32bit 리눅스에서는 아래 arm-linux-gnueabihf-를 arm-linux-gnueabi- 로 바꾼다.
- 
+
 * 라즈베리파이2 컴파일러 및 툴체인 설치
 ```sh
 $ mkdir ~/git/pi2
@@ -177,6 +177,12 @@ Breakpoint 1, start_kernel () at init/main.c:546
 550		/*
 (gdb) 
 
+```
+
+## 커널은 동작하나 루트 파일 시스템이 마운트 에러 나는 경우
+아래 명령을 사용하여 이미지를 1G 증가시킨다. (한 번 할 때마다 용량이 증가하므로 주의 한다)
+```sh
+$ qemu-img resize raspbian-jessie.img +1G
 ```
 
 ## GDB 사용 방법
