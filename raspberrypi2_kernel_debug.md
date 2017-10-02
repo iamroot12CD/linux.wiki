@@ -1,6 +1,6 @@
 # QEMU를 이용한 라즈베리파이2 커널 디버깅
 ## QEMU 컴파일
-* 참고 URL [Emulate Rapberry Pi 2 in QEMU](http://blog.3mdeb.com/2015/12/30/emulate-rapberry-pi-2-in-qemu/)
+* 참고 URL [Emulate Rapberry Pi 2 in QEMU](https://3mdeb.com/os-dev/emulate-rapberry-pi-2-in-qemu/)
 
 * QEMU 다운로드
 ```sh
